@@ -1,0 +1,36 @@
+GET http://localhost:8080/api/orders/by-user/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-06-13T160417.200.json
+
+###
+
+GET http://localhost:8080/api/users/2
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-06-13T022121.500.json
+
+###
+
+GET http://localhost:8080/api/users/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-06-13T022115.200.json
+
+###
+
+GET http://localhost:8080/api/users/1
+User-Agent: IntelliJ HTTP Client/IntelliJ IDEA 2026.1.3
+Accept-Encoding: br, deflate, gzip, x-gzip
+Accept: */*
+
+<> 2026-06-13T021842.404.json
+
+###
+

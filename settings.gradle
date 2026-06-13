@@ -1,0 +1,7 @@
+plugins {
+    id 'org.gradle.toolchains.foojay-resolver-convention' version '1.0.0'
+}
+rootProject.name = 'bff-services'
+include('order-service')
+include('user-service')
+include('bff')

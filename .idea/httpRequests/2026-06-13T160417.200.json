@@ -1,0 +1,11 @@
+{
+  "currency": "rub",
+  "id": 1001,
+  "listOfOrders": [
+    "test1",
+    "test2",
+    "test3"
+  ],
+  "orderAmount": 1000,
+  "userID": 1
+}
